@@ -1,9 +1,9 @@
 class FtLang < Formula
   desc "FT language toolchain — token-efficient language for AI"
   homepage "https://github.com/mfangtao/ft-lang"
-  url "https://github.com/mfangtao/ft-lang/releases/download/v1.4.2/ft-portable.zip"
-  version "1.4.2"
-  sha256 "4f13cb65926be080e9f14d9efe3f2f9c3d6a5ae977c3de29eb8f5782fae79fc1"
+  url "https://github.com/mfangtao/ft-lang/releases/download/v1.4.3/ft-portable.zip"
+  version "1.4.3"
+  sha256 "e84bb71ac56fa4ea2dd87c4deccc6f5a04eb832c7c711bf4315609760f73484c"
   license "MIT"
   depends_on "python@3.12"
 
